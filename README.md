@@ -1,5 +1,5 @@
 # WordWeave ✍️
-<<<<<<< HEAD
+
 > *Five words. Two minutes. One story.*
 
 A creative writing prompt generator with a built-in focus timer — designed to spark your imagination and sharpen your writing speed. Generate five curated word prompts and race against the clock to weave them into a story.
@@ -63,29 +63,7 @@ New round → words reset → repeat
 
 > *"The timer ring on the big screen made the whole room go silent in the last 30 seconds."*
 
-
-
 ![Event Photo](./public/images/WhatsApp%20Image%202026-05-19%20at%202.53.17%20PM.jpeg)
-
-
-=======
-
-> *Five words. Two minutes. One story.*
-
-A creative writing prompt generator with a built-in focus timer — designed to spark your imagination and sharpen your writing speed. Generate five curated word prompts and race against the clock to weave them into a story.
-
----
-
-## ✨ Features
-
-| Feature | Description |
-|---|---|
-| 🎲 **Smart Word Generation** | Get 5 unique prompts per round — 3 story-themed, 2 modern/tech-themed — from hand-curated word lists |
-| ⏱️ **Focus Timer** | 2-minute countdown with an animated SVG progress ring to keep you in the zone |
-| 🃏 **Interactive Word Cards** | Click to mark words as used (green highlight); selections auto-reset on new generation |
-| 🌙 **Dark Glassmorphism UI** | Sleek dark interface with cyan-violet gradient accents |
-
->>>>>>> 1f6f092fa0f30685ac5da21feb19c09483194f7a
 ---
 
 ## 🛠️ Tech Stack
@@ -161,10 +139,7 @@ wordweave/
 - [ ] Save & export your story drafts
 - [ ] Streak tracker for daily writing challenges
 - [ ] Share prompts via URL
-<<<<<<< HEAD
 - [ ] Leaderboard mode for live events
-=======
->>>>>>> 1f6f092fa0f30685ac5da21feb19c09483194f7a
 
 ---
 
@@ -174,8 +149,4 @@ MIT © [Harsh Wardhan](https://github.com/harshwardhan1507)
 
 ---
 
-<<<<<<< HEAD
 <p align="center">Built with ☕ and too many unfinished stories — battle-tested live at a ThinkTech event</p>
-=======
-<p align="center">Built with ☕ and too many unfinished stories</p>
->>>>>>> 1f6f092fa0f30685ac5da21feb19c09483194f7a
