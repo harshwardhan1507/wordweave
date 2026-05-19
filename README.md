@@ -63,13 +63,10 @@ New round → words reset → repeat
 
 > *"The timer ring on the big screen made the whole room go silent in the last 30 seconds."*
 
-![Event Photo](./public/images/WhatsApp%20Image%202026-05-19%20at%202.53.16%20PM.jpeg)
 
-![Event Photo](./public/images/WhatsApp%20Image%202026-05-19%20at%202.53.16%20PM%20(1).jpeg)
 
 ![Event Photo](./public/images/WhatsApp%20Image%202026-05-19%20at%202.53.17%20PM.jpeg)
 
-![Event Photo](./public/images/WhatsApp%20Image%202026-05-19%20at%202.53.17%20PM%20(1).jpeg)
 
 =======
 
